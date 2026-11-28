@@ -7,6 +7,17 @@ description: YZL-AIoT 南向设备端 C SDK（yzl-aiot-south；C89，无 malloc 
 > 应用侧接入 → `yzl-aiot-north`；平台总入口 → `yzl-aiot`；开放平台 `open.yzlkj.com` → `yzl-open-api`（不是同一套系统）。
 > 南向走 TCP 41032 / UDP 40501 / MQTT 1883，和北向 REST 是两条链路。
 
+## 📥 安装来源
+
+| 来源 | 命令 | 说明 |
+|---|---|---|
+| ClawHub（推荐） | `clawhub install yzl-aiot-south` | 带版本号，可用 `clawhub update yzl-aiot-south` 升级 |
+| Gitee（国内稳定） | `git clone https://gitee.com/yzl-aiot/yzl-aiot-south.git` | 克隆后复制到 `~/.dsh/skills/yzl-aiot-south/` |
+| GitHub | `git clone https://github.com/yzlkj/yzl-aiot-south.git` | 国内网络可能不稳定，仅作备选 |
+
+> 国内网络建议优先 ClawHub 或 Gitee；从 Gitee/GitHub 安装后，同样可用 `python tool.py check-update` 检查新版本。
+
+
 ## ⚙️ 运行时要求
 
 - **C89**：无 `malloc`、无 OS 依赖、不依赖 `stdint.h`；裸机或 FreeRTOS 均可
@@ -157,6 +168,10 @@ SDK 已随技能打包在 `sdk/`：
 - 官网：www.yzlkj.com
 
 ## 版本历史
+
+### v1.3.1 (2026-11-29) — 补充安装来源
+- 📥 新增「安装来源」：ClawHub / Gitee / GitHub
+- ℹ️ 接口与行为不变
 
 ### v1.3.0 (2026-11-27) — 自带接口库（C / Python）
 - 🧰 新增 `lib/south_client.py`（TCP/UDP 全功能）与 `lib/aiot_device.h`（C 内联封装）

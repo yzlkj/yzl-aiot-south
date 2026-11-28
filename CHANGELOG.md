@@ -1,5 +1,10 @@
 # 更新日志
 
+## v1.3.1 (2026-11-29) — 补充安装来源
+
+- 📥 新增「安装来源」：ClawHub / Gitee / GitHub 与仓库坐标。
+- ℹ️ 接口与行为不变。
+
 ## v1.3.0 (2026-11-27) — 自带接口库（C / Python）
 
 - 🧰 新增 `lib/south_client.py`（lgn/facs/hear/get_time/order_conf/order_reply/facs_his/OTA/UDP）

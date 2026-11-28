@@ -3,7 +3,7 @@
 > 云智联 AIoT 平台 `aiot.yzlkj.com` 的**南向设备端 C SDK**：让 MCU 用最少的代码连上平台。
 > **只服务南向设备端**；应用侧接入用 `yzl-aiot-north`，开放平台 `open.yzlkj.com` 用 `yzl-open-api`。
 
-**当前版本：v1.3.0**（自带接口库：C / Python）
+**当前版本：v1.3.1**（补充安装来源）（自带接口库：C / Python）
 
 ## 平台边界
 
@@ -16,9 +16,13 @@
 
 ## 安装
 
-```bash
-clawhub install yzl-aiot-south
-```
+| 来源 | 命令 |
+|---|---|
+| ClawHub（推荐） | `clawhub install yzl-aiot-south` |
+| Gitee（国内稳定） | `git clone https://gitee.com/yzl-aiot/yzl-aiot-south.git` |
+| GitHub | `git clone https://github.com/yzlkj/yzl-aiot-south.git` |
+
+> 国内建议 ClawHub 或 Gitee；GitHub 仅作备选。
 
 技能自带 `lib/`（`south_client.py`、`aiot_device.h`）与 `sdk/`（C SDK 源码、移植层、文档、示例、单测），不依赖外部工程。
 

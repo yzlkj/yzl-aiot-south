@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.join(HERE, "lib"))
 
 from south_client import SouthDevice, SouthError  # noqa: E402
 
-LOCAL_VERSION = "1.3.0"
+LOCAL_VERSION = "1.3.1"
 SKILL_SLUG = "yzl-aiot-south"
 CLAWHUB_REGISTRY = "https://clawhub.ai"
 VERSION_CACHE_FILE = os.path.join(HERE, ".version_cache.json")
