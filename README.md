@@ -3,7 +3,7 @@
 > 云智联 AIoT 平台 `aiot.yzlkj.com` 的**南向设备端 C SDK**：让 MCU 用最少的代码连上平台。
 > **只服务南向设备端**；应用侧接入用 `yzl-aiot-north`，开放平台 `open.yzlkj.com` 用 `yzl-open-api`。
 
-**当前版本：v1.3.1**（补充安装来源）（自带接口库：C / Python）
+**当前版本：v1.3.2**（补充安装来源）（自带接口库：C / Python）
 
 ## 平台边界
 

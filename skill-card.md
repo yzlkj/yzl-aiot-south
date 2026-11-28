@@ -35,7 +35,7 @@ Mitigation: Always send lgn first and wait for code 0; the SDK already refuses t
 **Other Properties Related to Output:** [Targets C89 toolchains (Keil MDK, IAR EWARM, GCC); the bundled Python tool needs Python 3.6+.] <br>
 
 ## Skill Version(s): <br>
-1.3.1 (source: server release metadata and artifact _meta.json) <br>
+1.3.2 (source: server release metadata and artifact _meta.json) <br>
 
 ## Ethical Considerations: <br>
 Users should evaluate whether this skill is appropriate for their environment, review any generated or modified files before relying on them, and apply their organization's safety, security, and compliance requirements before deployment. <br>
